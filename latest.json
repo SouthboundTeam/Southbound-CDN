@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "versionCode": 10011,
+  "versionName": "1.0.0.110",
+  "minVersionCode": 10011,
+  "apkUrl": "https://github.com",
+  "fallbackUrls": [],
+  "sha256": "PASTE_64_KARAKTER_SHA256_APK_ANDA_DISINI",
+  "sizeBytes": 62914560,
+  "releasePageUrl": "https://github.com",
+  "changelogEn": "1. Added Indonesian & Malay language\n2. Bug fixes",
+  "changelogId": "1. Menambahkan bahasa Indonesia & Melayu\n2. Perbaikan bug",
+  "changelogMs": "1. Ditambah bahasa Indonesia & Melayu\n2. Pembaikan bug"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "version": "1.0.0.110",
+  "minClientVersionCode": 10011,
+  "game": {
+    "label": "Game Data (Lite)",
+    "required": true,
+    "totalBytes": 1085157432,
+    "packages": [
+      {
+        "id": "base-lite",
+        "label": "Game Data GTA:SA + SA-MP",
+        "bytes": 1085157432,
+        "sha256": "35ab28ff2fc94298007b68b9ac8a1e05e3f124fd7dfb4a387171fbad892e3397",
+        "chunks": [
+          {
+            "index": 0,
+            "url": "https://github.com",
+            "bytes": 1085157432,
+            "sha256": "35ab28ff2fc94298007b68b9ac8a1e05e3f124fd7dfb4a387171fbad892e3397"
+          }
+        ]
+      }
+    ]
+  }
+}
