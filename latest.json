@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "versionCode": 10011,
-  "versionName": "1.0.0.110",
-  "minVersionCode": 10011,
-  "apkUrl": "https://github.com/SouthboundTeam/Southbound-CDN/releases/download/v10011/samp.apk",
+  "versionCode": 10012,
+  "versionName": "1.0.0.12",
+  "minVersionCode": 10012,
+  "apkUrl": "https://github.com/SouthboundTeam/Southbound-CDN/releases/download/v10012/southbound-launcher-1.0.0.12.apk",
   "fallbackUrls": [
-    "https://github.com/SouthboundTeam/Southbound-CDN/releases/download/v10011/samp.apk"
+    "https://github.com/SouthboundTeam/Southbound-CDN/releases/download/v10012/southbound-launcher-1.0.0.12.apk"
   ],
-  "sha256": "939f4533245ff753ae952b62e370c030793c19fdddf14671a67dcb7f2099ddb9",
-  "sizeBytes": 44487209,
+  "sha256": "3c800fc2bf61428751f976cdd3c004ae39158cb95a12672b75eaebf097ccafed",
+  "sizeBytes": 43989261,
   "releasePageUrl": "https://discord.com/channels/849866584080384001/1583225532173127792",
   "changelogEn": "1. Added Indonesian & Malay language\n2. Bug fixes",
   "changelogId": "1. Menambahkan bahasa Indonesia & Melayu\n2. Perbaikan bug",
