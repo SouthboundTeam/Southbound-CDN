@@ -7,8 +7,8 @@
   "fallbackUrls": [
     "https://github.com/SouthboundTeam/Southbound-CDN/releases/download/v10012/southbound-launcher-1.0.0.12.apk"
   ],
-  "sha256": "3c800fc2bf61428751f976cdd3c004ae39158cb95a12672b75eaebf097ccafed",
-  "sizeBytes": 43989261,
+  "sha256": "ccd35cf28a819312d246cff7a64d687bb71c9ade4aa651b5a4b0a5c361b8a800",
+  "sizeBytes": 43997453,
   "releasePageUrl": "https://discord.com/channels/849866584080384001/1583225532173127792",
   "changelogEn": "1. Added Indonesian & Malay language\n2. Bug fixes",
   "changelogId": "1. Menambahkan bahasa Indonesia & Melayu\n2. Perbaikan bug",
