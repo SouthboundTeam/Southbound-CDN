@@ -3,10 +3,12 @@
   "versionCode": 10011,
   "versionName": "1.0.0.110",
   "minVersionCode": 10011,
-  "apkUrl": "https://github.com",
-  "fallbackUrls": [],
-  "sha256": "PASTE_64_KARAKTER_SHA256_APK_ANDA_DISINI",
-  "sizeBytes": 62914560,
+  "apkUrl": "https://github.com/SouthboundTeam/Southbound-CDN/releases/download/v10011/samp.apk",
+  "fallbackUrls": [
+    "https://github.com/SouthboundTeam/Southbound-CDN/releases/download/v10011/samp.apk"
+  ],
+  "sha256": "939f4533245ff753ae952b62e370c030793c19fdddf14671a67dcb7f2099ddb9",
+  "sizeBytes": 44487209,
   "releasePageUrl": "https://discord.com/channels/849866584080384001/1583225532173127792",
   "changelogEn": "1. Added Indonesian & Malay language\n2. Bug fixes",
   "changelogId": "1. Menambahkan bahasa Indonesia & Melayu\n2. Perbaikan bug",
