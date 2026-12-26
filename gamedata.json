@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.0.0.110",
-  "minClientVersionCode": 10011,
+  "version": "1.0.0.12",
+  "minClientVersionCode": 10012,
   "game": {
     "label": "Game Data (Lite)",
     "required": true,
@@ -15,7 +15,7 @@
         "chunks": [
           {
             "index": 0,
-            "url": "https://github.com/SouthboundTeam/Southbound-CDN/releases/download/v10011/gamedata-lite.zip",
+            "url": "https://github.com/SouthboundTeam/Southbound-CDN/releases/download/gdv10010/gamedata-lite.zip",
             "bytes": 1085157432,
             "sha256": "35ab28ff2fc94298007b68b9ac8a1e05e3f124fd7dfb4a387171fbad892e3397"
           }
