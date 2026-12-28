@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "servers": [
+    {
+      "name": "Southbound Roleplay",
+      "ip": "94.23.145.137",
+      "port": 7776
+    }
+  ]
+}
